@@ -1,0 +1,180 @@
+{
+  "multipart": [
+    {
+      "when": {"facing": "north", "lit": "false"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_front_face"}
+    },
+    {
+      "when": {"facing": "north", "lit": "true"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_on"}
+    },
+    {
+      "when": {"facing": "north", "right_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_face", "y": 90}
+    },
+    {
+      "when": {"facing": "north", "right_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_input_face", "y": 90}
+    },
+    {
+      "when": {"facing": "north"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_back_face", "y": 180}
+    },
+    {
+      "when": {"facing": "north", "left_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_face", "y": 270}
+    },
+    {
+      "when": {"facing": "north", "left_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_input_face", "y": 270}
+    },
+    {
+      "when": {"facing": "north", "top_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_top_face"}
+    },
+    {
+      "when": {"facing": "north", "top_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_top_input_face"}
+    },
+    {
+      "when": {"facing": "north", "bottom_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_bottom_face"}
+    },
+    {
+      "when": {"facing": "north", "bottom_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_bottom_input_face"}
+    },
+    {
+      "when": {"facing": "east", "lit": "false"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_front_face", "y": 90}
+    },
+    {
+      "when": {"facing": "east", "lit": "true"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_on", "y": 90}
+    },
+    {
+      "when": {"facing": "east", "right_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_face", "y": 180}
+    },
+    {
+      "when": {"facing": "east", "right_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_input_face", "y": 180}
+    },
+    {
+      "when": {"facing": "east"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_back_face", "y": 270}
+    },
+    {
+      "when": {"facing": "east", "left_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_face"}
+    },
+    {
+      "when": {"facing": "east", "left_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_input_face"}
+    },
+    {
+      "when": {"facing": "east", "top_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_top_face", "y": 90}
+    },
+    {
+      "when": {"facing": "east", "top_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_top_input_face", "y": 90}
+    },
+    {
+      "when": {"facing": "east", "bottom_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_bottom_face", "y": 90}
+    },
+    {
+      "when": {"facing": "east", "bottom_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_bottom_input_face", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "lit": "false"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_front_face", "y": 180}
+    },
+    {
+      "when": {"facing": "south", "lit": "true"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_on", "y": 180}
+    },
+    {
+      "when": {"facing": "south", "right_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_face", "y": 270}
+    },
+    {
+      "when": {"facing": "south", "right_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_input_face", "y": 270}
+    },
+    {
+      "when": {"facing": "south"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_back_face"}
+    },
+    {
+      "when": {"facing": "south", "left_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_face", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "left_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_input_face", "y": 90}
+    },
+    {
+      "when": {"facing": "south", "top_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_top_face", "y": 180}
+    },
+    {
+      "when": {"facing": "south", "top_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_top_input_face", "y": 180}
+    },
+    {
+      "when": {"facing": "south", "bottom_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_bottom_face", "y": 180}
+    },
+    {
+      "when": {"facing": "south", "bottom_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_bottom_input_face", "y": 180}
+    },
+    {
+      "when": {"facing": "west", "lit": "false"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_front_face", "y": 270}
+    },
+    {
+      "when": {"facing": "west", "lit": "true"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_on", "y": 270}
+    },
+    {
+      "when": {"facing": "west", "right_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_face"}
+    },
+    {
+      "when": {"facing": "west", "right_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_input_face"}
+    },
+    {
+      "when": {"facing": "west"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_back_face", "y": 90}
+    },
+    {
+      "when": {"facing": "west", "left_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_face", "y": 180}
+    },
+    {
+      "when": {"facing": "west", "left_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_side_input_face", "y": 180}
+    },
+    {
+      "when": {"facing": "west", "top_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_top_face", "y": 270}
+    },
+    {
+      "when": {"facing": "west", "top_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_top_input_face", "y": 270}
+    },
+    {
+      "when": {"facing": "west", "bottom_mode": "none"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_bottom_face", "y": 270}
+    },
+    {
+      "when": {"facing": "west", "bottom_mode": "input"},
+      "apply": {"model": "solareum:block/radiant_oven/radiant_oven_bottom_input_face", "y": 270}
+    }
+  ]
+}

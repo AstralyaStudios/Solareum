@@ -1,0 +1,19 @@
+{
+  "crank_press": {
+    "sounds": [
+      "solareum:crank_press"
+    ]
+  },
+  "radiant_oven": {
+    "subtitle": "subtitles.solareum.radiant_oven",
+    "sounds": [
+      "solareum:radiant_oven_mono"
+    ]
+  },
+  "wrench": {
+    "subtitle": "subtitles.solareum.wrench",
+    "sounds": [
+      "solareum:wrench"
+    ]
+  }
+}

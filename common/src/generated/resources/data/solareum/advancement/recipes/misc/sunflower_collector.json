@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "has_photovoltaic_cell": {
+      "conditions": {
+        "items": [
+          {
+            "items": "solareum:photovoltaic_cell"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "solareum:sunflower_collector"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_photovoltaic_cell"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "solareum:sunflower_collector"
+    ]
+  }
+}

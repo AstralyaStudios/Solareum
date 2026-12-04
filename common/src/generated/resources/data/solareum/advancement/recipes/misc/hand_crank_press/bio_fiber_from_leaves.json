@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "has_leaves": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:leaves"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_leaves"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "solareum:hand_crank_press/bio_fiber_from_leaves"
+    ]
+  }
+}

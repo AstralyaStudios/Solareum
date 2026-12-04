@@ -1,0 +1,41 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "solareum:block/sunflower_collector"
+      }
+    },
+    {
+      "when": {
+        "north_output": "true"
+      },
+      "apply": {
+        "model": "solareum:block/sunflower_collector_connector_north"
+      }
+    },
+    {
+      "when": {
+        "south_output": "true"
+      },
+      "apply": {
+        "model": "solareum:block/sunflower_collector_connector_south"
+      }
+    },
+    {
+      "when": {
+        "east_output": "true"
+      },
+      "apply": {
+        "model": "solareum:block/sunflower_collector_connector_east"
+      }
+    },
+    {
+      "when": {
+        "west_output": "true"
+      },
+      "apply": {
+        "model": "solareum:block/sunflower_collector_connector_west"
+      }
+    }
+  ]
+}

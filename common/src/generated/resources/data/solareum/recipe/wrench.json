@@ -1,0 +1,21 @@
+{
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "C C",
+    " C ",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "solareum:wrench"
+  },
+  "type": "minecraft:crafting_shaped"
+}

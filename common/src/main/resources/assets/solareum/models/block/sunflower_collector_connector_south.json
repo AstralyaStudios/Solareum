@@ -1,0 +1,19 @@
+{
+	"parent": "solareum:block/sunflower_collector",
+	"elements": [
+		{
+			"name": "lux_connector",
+			"from": [6.5, 4.5, 14],
+			"to": [9.5, 7.5, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 5, 14]},
+			"faces": {
+				"north": {"uv": [11.25, 7.25, 12, 8], "texture": "#0"},
+				"east": {"uv": [11.75, 5.25, 12.25, 6], "texture": "#0"},
+				"south": {"uv": [11.25, 8, 12, 8.75], "texture": "#0"},
+				"west": {"uv": [7.5, 11.75, 8, 12.5], "texture": "#0"},
+				"up": {"uv": [11.75, 6, 12.5, 6.5], "texture": "#0"},
+				"down": {"uv": [8, 11.75, 8.75, 12.25], "texture": "#0"}
+			}
+		}
+	]
+}

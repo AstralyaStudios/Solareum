@@ -1,0 +1,33 @@
+{
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "solareum:bio_fiber_sheet"
+    },
+    "C": {
+      "item": "solareum:conductive_plate"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "O": {
+      "item": "solareum:copper_coil"
+    },
+    "P": {
+      "item": "solareum:photovoltaic_cell"
+    },
+    "S": {
+      "item": "minecraft:sunflower"
+    }
+  },
+  "pattern": [
+    "CPC",
+    "GSG",
+    "BOB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "solareum:sunflower_collector"
+  },
+  "type": "minecraft:crafting_shaped"
+}

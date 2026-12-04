@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "has_bio_fiber_sheet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "solareum:bio_fiber_sheet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "solareum:photovoltaic_cell"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_bio_fiber_sheet"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "solareum:photovoltaic_cell"
+    ]
+  }
+}

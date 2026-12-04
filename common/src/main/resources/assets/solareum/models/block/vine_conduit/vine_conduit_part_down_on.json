@@ -1,0 +1,9 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "solareum:block/vine_conduit/vine_conduit_part_down",
+	"textures": {
+		"vine": "solareum:block/vine_conduit/vine_conduit_on",
+		"particle": "solareum:block/vine_conduit/vine_conduit_on"
+	}
+}

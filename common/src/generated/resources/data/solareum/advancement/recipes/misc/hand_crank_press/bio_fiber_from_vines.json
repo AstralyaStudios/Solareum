@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "has_vine": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:vine"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_vine"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "solareum:hand_crank_press/bio_fiber_from_vines"
+    ]
+  }
+}

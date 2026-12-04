@@ -1,0 +1,4 @@
+{
+  "parent": "solareum:block/radiant_oven/radiant_oven_top_face",
+  "textures": {"2": "solareum:block/radiant_oven/radiant_oven_top_input"}
+}
