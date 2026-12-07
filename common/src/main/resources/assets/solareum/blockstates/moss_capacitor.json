@@ -1,0 +1,76 @@
+{
+  "multipart": [
+    {
+      "when": {"north_mode": "none"},
+      "apply": {"model": "solareum:block/moss_capacitor/side"}
+    },
+    {
+      "when": {"north_mode": "input"},
+      "apply": {"model": "solareum:block/moss_capacitor/side_input"}
+    },
+    {
+      "when": {"north_mode": "output"},
+      "apply": {"model": "solareum:block/moss_capacitor/side_output"}
+    },
+    {
+      "when": {"east_mode": "none"},
+      "apply": {"model": "solareum:block/moss_capacitor/side", "y": 90}
+    },
+    {
+      "when": {"east_mode": "input"},
+      "apply": {"model": "solareum:block/moss_capacitor/side_input", "y": 90}
+    },
+    {
+      "when": {"east_mode": "output"},
+      "apply": {"model": "solareum:block/moss_capacitor/side_output", "y": 90}
+    },
+    {
+      "when": {"south_mode": "none"},
+      "apply": {"model": "solareum:block/moss_capacitor/side", "y": 180}
+    },
+    {
+      "when": {"south_mode": "input"},
+      "apply": {"model": "solareum:block/moss_capacitor/side_input", "y": 180}
+    },
+    {
+      "when": {"south_mode": "output"},
+      "apply": {"model": "solareum:block/moss_capacitor/side_output", "y": 180}
+    },
+    {
+      "when": {"west_mode": "none"},
+      "apply": {"model": "solareum:block/moss_capacitor/side", "y": 270}
+    },
+    {
+      "when": {"west_mode": "input"},
+      "apply": {"model": "solareum:block/moss_capacitor/side_input", "y": 270}
+    },
+    {
+      "when": {"west_mode": "output"},
+      "apply": {"model": "solareum:block/moss_capacitor/side_output", "y": 270}
+    },
+    {
+      "when": {"up_mode": "none"},
+      "apply": {"model": "solareum:block/moss_capacitor/top"}
+    },
+    {
+      "when": {"up_mode": "input"},
+      "apply": {"model": "solareum:block/moss_capacitor/top_input"}
+    },
+    {
+      "when": {"up_mode": "output"},
+      "apply": {"model": "solareum:block/moss_capacitor/top_output"}
+    },
+    {
+      "when": {"down_mode": "none"},
+      "apply": {"model": "solareum:block/moss_capacitor/bottom"}
+    },
+    {
+      "when": {"down_mode": "input"},
+      "apply": {"model": "solareum:block/moss_capacitor/bottom_input"}
+    },
+    {
+      "when": {"down_mode": "output"},
+      "apply": {"model": "solareum:block/moss_capacitor/bottom_output"}
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "solareum:bio_fiber_sheet"
+    },
+    "C": {
+      "item": "solareum:conductive_plate"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "O": {
+      "item": "solareum:copper_coil"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "OFO",
+    "BCB"
+  ],
+  "result": {
+    "count": 1,
+    "item": "solareum:radiant_oven"
+  }
+}

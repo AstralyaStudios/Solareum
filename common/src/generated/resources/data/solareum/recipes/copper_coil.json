@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "solareum:conductive_plate"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "CSC"
+  ],
+  "result": {
+    "count": 1,
+    "item": "solareum:copper_coil"
+  }
+}

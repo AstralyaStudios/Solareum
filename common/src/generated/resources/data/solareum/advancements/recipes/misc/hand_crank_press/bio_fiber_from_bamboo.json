@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "has_bamboo": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:bamboo"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_bamboo"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "solareum:hand_crank_press/bio_fiber_from_bamboo"
+    ]
+  }
+}

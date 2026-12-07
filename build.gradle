@@ -1,7 +1,8 @@
 plugins {
-    id 'dev.architectury.loom' version '1.11-SNAPSHOT' apply false
-    id 'architectury-plugin' version '3.4-SNAPSHOT'
-    id 'com.gradleup.shadow' version '8.3.6' apply false
+    id 'com.diffplug.spotless' version '7.0.2' apply false
+    id 'dev.architectury.loom' version '1.7.421' apply false
+    id 'architectury-plugin' version '3.4.161'
+    id 'com.github.johnrengelman.shadow' version '8.1.1' apply false
 }
 
 architectury {
@@ -13,40 +14,121 @@ allprojects {
     version = rootProject.mod_version
 }
 
+def recipeViewer = providers.gradleProperty('recipe_viewer').getOrElse('none')
+if (!(recipeViewer in ['none', 'jei', 'rei', 'emi'])) {
+    throw new GradleException("Invalid recipe_viewer '${recipeViewer}'. Use none, jei, rei, or emi.")
+}
+
 subprojects {
     apply plugin: 'dev.architectury.loom'
     apply plugin: 'architectury-plugin'
     apply plugin: 'maven-publish'
+    apply plugin: 'com.diffplug.spotless'
+
+    spotless {
+        java {
+            target 'src/main/java/**/*.java', 'src/test/java/**/*.java'
+            removeUnusedImports()
+            googleJavaFormat()
+            formatAnnotations()
+        }
+    }
 
     base {
         archivesName = "$rootProject.archives_name-$project.name"
-    }
-
-    repositories {
-        maven {
-            name = 'NeoForged'
-            url = 'https://maven.neoforged.net/releases'
-        }
     }
 
     loom {
         silentMojangMappingsLicense()
     }
 
+    repositories {
+        maven { url = "https://maven.parchmentmc.org" }
+        maven {
+            name = 'JEI'
+            url = 'https://maven.blamejared.com/'
+            content { includeGroup 'mezz.jei' }
+        }
+        maven {
+            name = 'Shedaniel'
+            url = 'https://maven.shedaniel.me/'
+            content {
+                includeGroup 'me.shedaniel'
+                includeGroup 'me.shedaniel.cloth'
+            }
+        }
+        maven {
+            name = 'Sleeping Town'
+            url = 'https://repo.sleeping.town/'
+            content { includeGroup 'dev.emi' }
+        }
+    }
+
+    def viewerPlatform = project.name
+    def commonModule = viewerPlatform == 'common'
+    def fabricMappings = viewerPlatform != 'forge'
+    def jeiCommonApi = fabricMappings ? 'common-api-intermediary' : 'common-api'
+    def reiApi = commonModule ? 'api' : "api-${viewerPlatform}"
+    def emiApi = commonModule ? 'fabric' : viewerPlatform
+
     dependencies {
-        minecraft "net.minecraft:minecraft:$rootProject.minecraft_version"
-        mappings loom.officialMojangMappings()
+        modCompileOnly("mezz.jei:jei-${rootProject.minecraft_version}-${jeiCommonApi}:${rootProject.jei_version}") {
+            transitive = false
+        }
+        modCompileOnly "me.shedaniel:RoughlyEnoughItems-${reiApi}:${rootProject.rei_version}"
+        modCompileOnly("dev.emi:emi-${emiApi}:${rootProject.emi_version}:api") {
+            transitive = false
+        }
+
+        if (!commonModule) {
+            switch (recipeViewer) {
+                case 'jei':
+                    modLocalRuntime("mezz.jei:jei-${rootProject.minecraft_version}-${viewerPlatform}:${rootProject.jei_version}") {
+                        transitive = false
+                    }
+                    break
+                case 'rei':
+                    modLocalRuntime("me.shedaniel:RoughlyEnoughItems-${viewerPlatform}:${rootProject.rei_version}") {
+                        transitive = false
+                    }
+                    def clothVersion = viewerPlatform == 'fabric'
+                            ? rootProject.cloth_config_fabric_version : rootProject.cloth_config_forge_version
+                    modLocalRuntime("me.shedaniel.cloth:cloth-config-${viewerPlatform}:${clothVersion}") {
+                        transitive = false
+                    }
+                    if (viewerPlatform == 'fabric') {
+                        modLocalRuntime("me.shedaniel:error-notifier-fabric:${rootProject.rei_error_notifier_version}") {
+                            transitive = false
+                        }
+                        modLocalRuntime("me.shedaniel.cloth:basic-math:${rootProject.rei_basic_math_version}") {
+                            transitive = false
+                        }
+                    }
+                    break
+                case 'emi':
+                    modLocalRuntime("dev.emi:emi-${viewerPlatform}:${rootProject.emi_version}") {
+                        transitive = false
+                    }
+                    break
+            }
+        }
+
+        minecraft "com.mojang:minecraft:$rootProject.minecraft_version"
+        mappings loom.layered {
+            officialMojangMappings()
+            parchment('org.parchmentmc.data:parchment-1.20.1:2023.09.03@zip')
+        }
     }
 
     java {
         withSourcesJar()
 
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        toolchain.languageVersion = JavaLanguageVersion.of(17)
     }
 
     tasks.withType(JavaCompile).configureEach {
-        it.options.release = 17
+        options.encoding = "UTF-8"
+        options.release = 17
     }
 
     publishing {

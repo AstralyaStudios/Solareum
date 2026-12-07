@@ -1,0 +1,27 @@
+{
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "solareum:bio_fiber_sheet"
+    },
+    "C": {
+      "item": "solareum:conductive_plate"
+    },
+    "M": {
+      "item": "minecraft:moss_block"
+    },
+    "O": {
+      "item": "solareum:copper_coil"
+    }
+  },
+  "pattern": [
+    "CBC",
+    "MOM",
+    "CBC"
+  ],
+  "result": {
+    "count": 1,
+    "item": "solareum:moss_capacitor"
+  },
+  "type": "minecraft:crafting_shaped"
+}

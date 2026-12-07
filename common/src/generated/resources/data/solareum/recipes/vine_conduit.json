@@ -1,0 +1,24 @@
+{
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "solareum:bio_fiber"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "V": {
+      "item": "minecraft:vine"
+    }
+  },
+  "pattern": [
+    " V ",
+    "CBC",
+    " V "
+  ],
+  "result": {
+    "count": 8,
+    "item": "solareum:vine_conduit"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "solareum:block/moss_capacitor/side",
+  "textures": {
+    "0": "solareum:block/moss_capacitor/moss_capacitor_side_output"
+  }
+}

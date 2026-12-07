@@ -3,7 +3,7 @@
   "id": "solareum",
   "version": "${version}",
   "name": "Solareum",
-  "description": "A clean Solareum Architectury workspace.",
+  "description": "A solarpunk technology mod that brings nature and technology together through renewable energy, living infrastructure and sustainable machinery.",
   "authors": [
     "Astralya"
   ],
@@ -12,13 +12,25 @@
   "entrypoints": {
     "main": [
       "net.astralya.solareum.fabric.SolareumFabric"
+    ],
+    "client": [
+      "net.astralya.solareum.fabric.SolareumFabricClient"
+    ],
+    "jei_mod_plugin": [
+      "net.astralya.solareum.client.compat.SolareumJeiPlugin"
+    ],
+    "rei_client": [
+      "net.astralya.solareum.client.compat.SolareumReiPlugin"
+    ],
+    "emi": [
+      "net.astralya.solareum.client.compat.SolareumEmiPlugin"
     ]
   },
   "depends": {
-    "fabricloader": ">=0.15.11",
-    "minecraft": "~1.20.1",
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.20.1",
     "java": ">=17",
     "architectury": ">=9.2.14",
-    "fabric-api": "*"
+    "fabric-api": ">=0.92.6+1.20.1"
   }
 }

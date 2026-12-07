@@ -1,5 +1,5 @@
 plugins {
-    id 'com.gradleup.shadow'
+    id 'com.github.johnrengelman.shadow'
 }
 
 architectury {
@@ -14,7 +14,6 @@ configurations {
     }
     compileClasspath.extendsFrom common
     runtimeClasspath.extendsFrom common
-    developmentForge.extendsFrom common
 
     shadowBundle {
         canBeResolved = true
@@ -52,6 +51,7 @@ dependencies {
     modImplementation "dev.architectury:architectury-forge:$rootProject.architectury_api_version"
 
     common(project(path: ':common', configuration: 'namedElements')) { transitive = false }
+    developmentForge(project(path: ":common", configuration: "namedElements")) { transitive = false }
     shadowBundle project(path: ':common', configuration: 'transformProductionForge')
 }
 
@@ -63,6 +63,8 @@ processResources {
 }
 
 shadowJar {
+    // Loom's data run uses the main source set directly.
+    exclude 'net/astralya/solareum/forge/datagen/**'
     configurations = [project.configurations.shadowBundle]
     archiveClassifier = 'dev-shadow'
 }
