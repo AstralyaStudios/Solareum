@@ -32,6 +32,7 @@ public final class ModLanguageProvider extends LanguageProvider {
     add(ModItems.COPPER_COIL.get(), "Copper Coil");
     add(ModItems.PHOTOVOLTAIC_CELL.get(), "Photovoltaic Cell");
     add(ModItems.WRENCH.get(), "Wrench");
+    add(ModItems.SOLAR_JOURNAL.get(), "Solar Journal");
 
     add(
         "tooltip.solareum.bio_fiber.description",
@@ -196,5 +197,12 @@ public final class ModLanguageProvider extends LanguageProvider {
     add("gui.solareum.text_size.decrease", "Decrease Text Size");
     add("gui.solareum.text_size.increase", "Increase Text Size");
     add("gui.solareum.text_size.scroll", "Scroll to read more.");
+    add("book.solareum.solar_journal", "Solar Journal");
+    add(
+        "book.solareum.solar_journal.landing",
+        "A workshop guide to hand fabrication and the power of sunlight.");
+    add(
+        "message.solareum.solar_journal.open_failed",
+        "Could not open the Solar Journal. Make sure Patchouli is installed.");
   }
 }

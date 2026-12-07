@@ -19,6 +19,8 @@ if (!(recipeViewer in ['none', 'jei', 'rei', 'emi'])) {
     throw new GradleException("Invalid recipe_viewer '${recipeViewer}'. Use none, jei, rei, or emi.")
 }
 
+def patchouliRuntime = providers.gradleProperty('patchouli_runtime').map { it.toBoolean() }.getOrElse(false)
+
 subprojects {
     apply plugin: 'dev.architectury.loom'
     apply plugin: 'architectury-plugin'
@@ -38,6 +40,21 @@ subprojects {
         archivesName = "$rootProject.archives_name-$project.name"
     }
 
+    tasks.named('processResources') {
+        if (project.name in ['fabric', 'forge']) {
+            // Patchouli discovers book descriptors from the loader's mod roots.
+            from(rootProject.file('common/src/main/resources')) {
+                include 'data/solareum/patchouli_books/**/book.json'
+            }
+        }
+    }
+
+    tasks.matching { it.name == 'shadowJar' }.configureEach {
+        filesMatching('data/solareum/patchouli_books/**/book.json') {
+            duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+        }
+    }
+
     loom {
         silentMojangMappingsLicense()
     }
@@ -47,7 +64,10 @@ subprojects {
         maven {
             name = 'JEI'
             url = 'https://maven.blamejared.com/'
-            content { includeGroup 'mezz.jei' }
+            content {
+                includeGroup 'mezz.jei'
+                includeGroup 'vazkii.patchouli'
+            }
         }
         maven {
             name = 'Shedaniel'
@@ -81,6 +101,12 @@ subprojects {
         }
 
         if (!commonModule) {
+            if (patchouliRuntime) {
+                modLocalRuntime("vazkii.patchouli:Patchouli:${rootProject.patchouli_version}-${viewerPlatform.toUpperCase(Locale.ROOT)}") {
+                    // Fabric already supplies its own newer Fabric API.
+                    exclude group: 'net.fabricmc.fabric-api', module: 'fabric-api'
+                }
+            }
             switch (recipeViewer) {
                 case 'jei':
                     modLocalRuntime("mezz.jei:jei-${rootProject.minecraft_version}-${viewerPlatform}:${rootProject.jei_version}") {

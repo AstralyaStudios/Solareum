@@ -4,6 +4,7 @@ import dev.architectury.registry.registries.DeferredRegister;
 import dev.architectury.registry.registries.RegistrySupplier;
 import net.astralya.solareum.Solareum;
 import net.astralya.solareum.block.ModBlocks;
+import net.astralya.solareum.item.custom.SolarJournalItem;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -24,6 +25,10 @@ public final class ModItems {
       ITEMS.register("copper_coil", () -> new Item(new Item.Properties()));
   public static final RegistrySupplier<Item> WRENCH =
       ITEMS.register("wrench", () -> new Item(new Item.Properties()));
+
+  public static final RegistrySupplier<Item> SOLAR_JOURNAL =
+      ITEMS.register(
+          "solar_journal", () -> new SolarJournalItem(new Item.Properties().stacksTo(1)));
 
   public static final RegistrySupplier<Item> HAND_CRANK_PRESS =
       ITEMS.register(

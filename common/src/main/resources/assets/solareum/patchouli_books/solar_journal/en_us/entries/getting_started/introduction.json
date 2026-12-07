@@ -1,0 +1,17 @@
+{
+  "name": "Introduction",
+  "icon": "solareum:bio_fiber",
+  "category": "solareum:getting_started",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Solareum brings sunlight and living materials into your workshop. Build a $(l:solareum:fabrication/hand_crank_press)Hand-Crank Press$(/l) first, then turn plants into the $(l:solareum:fabrication/crafting_components)Crafting Components$(/l) you need for your first $(l:solareum:energy_infrastructure/sunflower_collector)Sunflower Collector$(/l)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:solar_journal",
+      "text": "Your journal costs one Book and one Bio-Fiber."
+    }
+  ]
+}

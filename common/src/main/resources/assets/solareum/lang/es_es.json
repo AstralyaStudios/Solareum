@@ -126,5 +126,9 @@
   "message.solareum.sunflower_collector.output": "Lux: Salida",
   "gui.solareum.text_size.decrease": "Reducir tamaño del texto",
   "gui.solareum.text_size.increase": "Aumentar tamaño del texto",
-  "gui.solareum.text_size.scroll": "Desplázate para leer más."
+  "gui.solareum.text_size.scroll": "Desplázate para leer más.",
+  "book.solareum.solar_journal": "Diario solar",
+  "book.solareum.solar_journal.landing": "Una guía para fabricar a mano y aprovechar la luz del sol.",
+  "item.solareum.solar_journal": "Diario solar",
+  "message.solareum.solar_journal.open_failed": "No se pudo abrir el Diario solar. Asegúrate de que Patchouli esté instalado."
 }

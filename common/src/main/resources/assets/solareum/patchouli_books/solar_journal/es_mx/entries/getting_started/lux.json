@@ -1,0 +1,16 @@
+{
+  "name": "Lux",
+  "icon": "solareum:photovoltaic_cell",
+  "category": "solareum:getting_started",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El Lux es energía renovable. El Colector de girasol convierte la luz del día en Lux. Las máquinas contiguas pueden intercambiarlo por caras compatibles. Usa Conductos de enredaderas para llevarlo más lejos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El Capacitor de musgo guarda el Lux sobrante. El Horno radiante gasta Lux para fundir objetos. Las pantallas muestran el Lux almacenado y cuánta energía se genera, se transfiere o se consume."
+    }
+  ]
+}

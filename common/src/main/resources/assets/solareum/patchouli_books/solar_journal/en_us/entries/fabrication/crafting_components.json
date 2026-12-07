@@ -1,0 +1,30 @@
+{
+  "name": "Crafting Components",
+  "icon": "solareum:conductive_plate",
+  "category": "solareum:fabrication",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:bio_fiber",
+      "link_recipe": true,
+      "text": "Press 4 leaves (any leaf type), 2 vines, or 2 bamboo to get 1 Bio-Fiber. Press 2 Bio-Fiber to get 1 Bio-Fiber Sheet. Use the sheets in machine frames and solar cells."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:conductive_plate",
+      "link_recipe": true,
+      "text": "Press 1 Copper Ingot with 1 Redstone Dust to get 1 Conductive Plate. Use plates to craft Copper Coils or as electrical parts in machines."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:copper_coil",
+      "text": "Copper Coils are used in Lux machines."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:photovoltaic_cell",
+      "text": "Photovoltaic Cells go into the Sunflower Collector."
+    }
+  ]
+}

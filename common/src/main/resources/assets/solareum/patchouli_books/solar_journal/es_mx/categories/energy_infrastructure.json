@@ -1,0 +1,6 @@
+{
+  "name": "Infraestructura energética",
+  "description": "Genera, almacena y distribuye Lux.",
+  "icon": "solareum:sunflower_collector",
+  "sortnum": 2
+}

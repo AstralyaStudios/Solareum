@@ -19,6 +19,7 @@ import net.minecraft.data.recipes.RecipeBuilder;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
+import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.ItemStack;
@@ -33,6 +34,12 @@ public final class ModRecipeProvider extends RecipeProvider {
 
   @Override
   protected void buildRecipes(Consumer<FinishedRecipe> recipeOutput) {
+    ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.SOLAR_JOURNAL.get())
+        .requires(Items.BOOK)
+        .requires(ModItems.BIO_FIBER.get())
+        .unlockedBy("has_bio_fiber", has(ModItems.BIO_FIBER.get()))
+        .save(recipeOutput);
+
     ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.PHOTOVOLTAIC_CELL.get())
         .pattern("GGG")
         .pattern("CRC")

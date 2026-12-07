@@ -1,0 +1,22 @@
+{
+  "name": "Capacitor de musgo",
+  "icon": "solareum:moss_capacitor",
+  "category": "solareum:energy_infrastructure",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:moss_capacitor",
+      "link_recipe": true,
+      "text": "Almacena hasta 250.000 Lux. Puede recibir hasta 100 Lux/t y enviar hasta 100 Lux/t. Cada límite se comparte entre las caras correspondientes. La pantalla muestra el Lux almacenado y el flujo real."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usa la $(l:solareum:machinery_configuration/wrench)Llave inglesa$(/l) en cualquier cara para alternar entre desactivada, entrada y salida. Conecta una fuente a una entrada y una máquina o un conducto a una salida."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:moss_capacitor"
+    }
+  ]
+}

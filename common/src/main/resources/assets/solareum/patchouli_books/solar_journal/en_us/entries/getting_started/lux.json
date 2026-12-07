@@ -1,0 +1,16 @@
+{
+  "name": "Lux",
+  "icon": "solareum:photovoltaic_cell",
+  "category": "solareum:getting_started",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Lux is renewable energy. A Sunflower Collector turns daylight into Lux. Adjacent machines can exchange it through compatible faces. Use Vine Conduits to carry it farther."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Moss Capacitor stores surplus Lux. A Radiant Oven spends Lux to smelt items. The machines’ screens show stored Lux and how much is being generated, transferred, or used."
+    }
+  ]
+}

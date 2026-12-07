@@ -1,0 +1,22 @@
+{
+  "name": "Hand-Crank Press",
+  "icon": "solareum:hand_crank_press",
+  "category": "solareum:fabrication",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:hand_crank_press",
+      "link_recipe": true,
+      "text": "Use an ingredient on the Press to insert one item at a time. For recipes with several ingredients, add each required quantity before cranking."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With an empty main hand, sneak and use the Press to crank it. Once it stops, use it while standing to collect the result or retrieve ingredients left in the tray. See $(l:solareum:fabrication/crafting_components)Crafting Components$(/l) for ingredient counts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:hand_crank_press"
+    }
+  ]
+}

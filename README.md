@@ -31,3 +31,13 @@ Run with Java 17.
 
 The Moss Capacitor uses the vanilla lever click at the original volume and pitch
 because Minecraft 1.20.1 lacks the copper bulb sound event.
+
+## Solar Journal
+
+Craft the Solar Journal from a vanilla Book and one Bio-Fiber, or find it in the
+Solareum creative tab. Install Patchouli to open the journal. It covers
+fabrication, Lux infrastructure, and machine controls in English, Spanish
+(Spain), and Spanish (Mexico).
+
+Use `-Ppatchouli_runtime=true` to add Patchouli to a local development run.
+The `recipe_viewer` setting controls recipe viewers independently.

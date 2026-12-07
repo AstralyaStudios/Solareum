@@ -126,5 +126,9 @@
   "message.solareum.sunflower_collector.output": "Lux: Output",
   "gui.solareum.text_size.decrease": "Decrease Text Size",
   "gui.solareum.text_size.increase": "Increase Text Size",
-  "gui.solareum.text_size.scroll": "Scroll to read more."
+  "gui.solareum.text_size.scroll": "Scroll to read more.",
+  "book.solareum.solar_journal": "Solar Journal",
+  "book.solareum.solar_journal.landing": "A workshop guide to hand fabrication and the power of sunlight.",
+  "item.solareum.solar_journal": "Solar Journal",
+  "message.solareum.solar_journal.open_failed": "Could not open the Solar Journal. Make sure Patchouli is installed."
 }

@@ -1,0 +1,17 @@
+{
+  "name": "Introducción",
+  "icon": "solareum:bio_fiber",
+  "category": "solareum:getting_started",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Solareum lleva la luz del sol y los materiales vivos a tu taller. Construye primero una $(l:solareum:fabrication/hand_crank_press)Prensa de manivela$(/l) y transforma plantas en los $(l:solareum:fabrication/crafting_components)Componentes$(/l) para tu primer $(l:solareum:energy_infrastructure/sunflower_collector)Colector de girasol$(/l)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:solar_journal",
+      "text": "Tu diario cuesta un libro y una unidad de biofibra."
+    }
+  ]
+}
