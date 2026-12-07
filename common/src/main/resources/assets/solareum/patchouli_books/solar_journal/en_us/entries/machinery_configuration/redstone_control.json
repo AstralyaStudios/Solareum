@@ -1,0 +1,16 @@
+{
+  "name": "Redstone Control",
+  "icon": "solareum:radiant_oven",
+  "category": "solareum:machinery_configuration",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Click Redstone Control in the Collector, Capacitor, or Oven screen to cycle modes. $(br2)$(bold)Ignored$() works regardless of the signal. $(bold)High$() requires a signal. $(bold)Low$() requires no signal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Redstone gates Collector generation, Capacitor output, and Oven smelting. The Collector can still send stored Lux, and the Capacitor and Oven can still receive it. $(br2)Comparators on these machines read stored Lux, from 0 when empty to 15 when full."
+    }
+  ]
+}

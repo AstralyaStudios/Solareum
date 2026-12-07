@@ -1,0 +1,22 @@
+{
+  "name": "Horno radiante",
+  "icon": "solareum:radiant_oven",
+  "category": "solareum:machinery_configuration",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:radiant_oven",
+      "link_recipe": true,
+      "text": "Los dos carriles funden de forma independiente con recetas de horno. Cada fundición cuesta 2.000 Lux. El horno almacena 2.000 Lux, recibe hasta 20 Lux/t en total y comparte hasta 20 Lux/t de consumo entre ambos carriles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Suministra Lux y deja espacio en la ranura de salida. Las tolvas introducen ingredientes desde arriba y extraen resultados desde abajo. Usa la $(l:solareum:machinery_configuration/wrench)Llave inglesa$(/l) para cambiar la entrada de Lux por arriba, abajo, a la izquierda o a la derecha. El frente y la parte trasera están bloqueados."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:radiant_oven"
+    }
+  ]
+}

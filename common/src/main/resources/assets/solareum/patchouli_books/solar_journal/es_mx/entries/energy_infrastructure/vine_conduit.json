@@ -1,0 +1,22 @@
+{
+  "name": "Conducto de enredaderas",
+  "icon": "solareum:vine_conduit",
+  "category": "solareum:energy_infrastructure",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:vine_conduit",
+      "link_recipe": true,
+      "text": "Los conductos se conectan automáticamente a conductos vecinos y puertos de Lux compatibles. Una red conectada transporta hasta 400 Lux/t en total. Los conductos transportan Lux sin almacenarlo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usa la $(l:solareum:machinery_configuration/wrench)Llave inglesa$(/l) sobre una cara o un brazo del conducto para desactivar la conexión de ese lado. Vuelve a usarla para recuperar la conexión automática."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:vine_conduit"
+    }
+  ]
+}

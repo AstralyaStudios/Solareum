@@ -1,0 +1,22 @@
+{
+  "name": "Sunflower Collector",
+  "icon": "solareum:sunflower_collector",
+  "category": "solareum:energy_infrastructure",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:sunflower_collector",
+      "link_recipe": true,
+      "text": "Place it with open sky above in a dimension with skylight and a day-night cycle. It generates up to 20 Lux/t in clear daylight, 10 Lux/t in rain that reaches it, and 5 Lux/t in daytime thunderstorms. At night it generates no Lux."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The collector holds 1,000 Lux and can send up to 20 Lux/t across all enabled outputs combined. Use the $(l:solareum:machinery_configuration/wrench)Wrench$(/l) to toggle horizontal outputs. The screen shows sky access, weather, and actual generation and output."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:sunflower_collector"
+    }
+  ]
+}

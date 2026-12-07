@@ -54,3 +54,12 @@ You are welcome to include Solareum in your modpacks or create addons for it.
 **💬 Feedback & Community**
 
 Suggestions, bug reports, and feedback are always welcome. Help us shape the future of Solareum as its ecosystem continues to grow.
+## Solar Journal
+
+Craft the Solar Journal from a vanilla Book and one Bio-Fiber, or find it in the
+Solareum creative tab. Install Patchouli to open the journal. It covers
+fabrication, Lux infrastructure, and machine controls in English, Spanish
+(Spain), and Spanish (Mexico).
+
+Use `-Ppatchouli_runtime=true` to add Patchouli to a local development run.
+The `recipe_viewer` setting controls recipe viewers independently.

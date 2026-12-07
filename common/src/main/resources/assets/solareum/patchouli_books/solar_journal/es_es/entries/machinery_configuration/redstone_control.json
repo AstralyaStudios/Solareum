@@ -1,0 +1,16 @@
+{
+  "name": "Control de redstone",
+  "icon": "solareum:radiant_oven",
+  "category": "solareum:machinery_configuration",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Haz clic en Control de redstone en la pantalla del colector, capacitor u horno para cambiar de modo. $(br2)$(bold)Ignorar señal$() funciona con o sin señal. $(bold)Señal alta$() requiere una señal. $(bold)Señal baja$() requiere que no haya señal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La señal controla la generación del colector, la salida del capacitor y la fundición del horno. El colector puede seguir enviando Lux almacenado, y el capacitor y el horno pueden seguir recibiéndolo. $(br2)Los comparadores miden el Lux almacenado, de 0 en vacío a 15 con el depósito lleno."
+    }
+  ]
+}

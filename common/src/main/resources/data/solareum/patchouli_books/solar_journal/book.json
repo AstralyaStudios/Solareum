@@ -1,0 +1,12 @@
+{
+  "name": "book.solareum.solar_journal",
+  "landing_text": "book.solareum.solar_journal.landing",
+  "use_resource_pack": true,
+  "dont_generate_book": true,
+  "custom_book_item": "solareum:solar_journal",
+  "show_progress": false,
+  "link_color": "386144",
+  "link_hover_color": "23683E",
+  "nameplate_color": "55754A",
+  "index_icon": "solareum:sunflower_collector"
+}

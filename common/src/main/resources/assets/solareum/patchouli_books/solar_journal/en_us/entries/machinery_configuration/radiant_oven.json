@@ -1,0 +1,22 @@
+{
+  "name": "Radiant Oven",
+  "icon": "solareum:radiant_oven",
+  "category": "solareum:machinery_configuration",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:radiant_oven",
+      "link_recipe": true,
+      "text": "The two lanes smelt independently using furnace recipes. Each smelt costs 2,000 Lux. The oven holds 2,000 Lux, accepts up to 20 Lux/t in total, and shares up to 20 Lux/t of processing power between both lanes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Supply Lux and leave room in the output slot. Hoppers insert ingredients from above and extract results from below. Use the $(l:solareum:machinery_configuration/wrench)Wrench$(/l) to toggle Lux input on the top, bottom, left, or right. The front and back are locked."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:radiant_oven"
+    }
+  ]
+}

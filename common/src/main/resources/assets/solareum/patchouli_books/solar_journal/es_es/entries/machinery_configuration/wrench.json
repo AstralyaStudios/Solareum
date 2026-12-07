@@ -1,0 +1,18 @@
+{
+  "name": "Llave inglesa",
+  "icon": "solareum:wrench",
+  "category": "solareum:machinery_configuration",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:wrench",
+      "link_recipe": true,
+      "text": "Usa la llave inglesa en la cara que quieras configurar. Consulta los puertos activos en el menú de la máquina. En un $(l:solareum:energy_infrastructure/vine_conduit)Conducto de enredaderas$(/l), la llave activa o desactiva la conexión del lado elegido."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:wrench"
+    }
+  ]
+}

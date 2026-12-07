@@ -19,5 +19,6 @@ public final class ModItemModelProvider extends ItemModelProvider {
     basicItem(ModItems.PHOTOVOLTAIC_CELL.get());
     basicItem(ModItems.COPPER_COIL.get());
     basicItem(ModItems.WRENCH.get());
+    basicItem(ModItems.SOLAR_JOURNAL.get());
   }
 }

@@ -1,0 +1,22 @@
+{
+  "name": "Moss Capacitor",
+  "icon": "solareum:moss_capacitor",
+  "category": "solareum:energy_infrastructure",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:moss_capacitor",
+      "link_recipe": true,
+      "text": "Stores up to 250,000 Lux. It can receive up to 100 Lux/t and send up to 100 Lux/t, each shared across the corresponding faces. The screen shows stored Lux and actual flow."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use the $(l:solareum:machinery_configuration/wrench)Wrench$(/l) on any face to cycle between disabled, input, and output. Connect a source to an input and a machine or conduit to an output."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:moss_capacitor"
+    }
+  ]
+}

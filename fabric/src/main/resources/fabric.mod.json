@@ -33,6 +33,9 @@
     "architectury": ">=13.0.8",
     "fabric-api": ">=0.116.10+1.21.1"
   },
+  "suggests": {
+    "patchouli": "*"
+  },
   "mixins": [
     "solareum.mixins.json"
   ]

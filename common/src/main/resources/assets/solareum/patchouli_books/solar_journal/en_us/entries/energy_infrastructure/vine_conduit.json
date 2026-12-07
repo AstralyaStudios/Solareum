@@ -1,0 +1,22 @@
+{
+  "name": "Vine Conduit",
+  "icon": "solareum:vine_conduit",
+  "category": "solareum:energy_infrastructure",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:vine_conduit",
+      "link_recipe": true,
+      "text": "Conduits automatically connect to neighboring conduits and compatible Lux ports. A connected network can carry up to 400 Lux/t in total. Conduits carry Lux without storing it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use the $(l:solareum:machinery_configuration/wrench)Wrench$(/l) on a conduit face or arm to disable the connection on that side. Use it again to restore automatic linking."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:vine_conduit"
+    }
+  ]
+}

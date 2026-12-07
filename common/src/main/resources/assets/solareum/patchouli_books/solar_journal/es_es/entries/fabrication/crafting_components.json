@@ -1,0 +1,30 @@
+{
+  "name": "Componentes",
+  "icon": "solareum:conductive_plate",
+  "category": "solareum:fabrication",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:bio_fiber",
+      "link_recipe": true,
+      "text": "Prensa 4 unidades de hojas (de cualquier tipo), 2 enredaderas o 2 bambús para obtener 1 unidad de Biofibra. Prensa 2 unidades de Biofibra para obtener 1 Lámina de biofibra. Usa las láminas en máquinas y células fotovoltaicas."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:conductive_plate",
+      "link_recipe": true,
+      "text": "Prensa 1 lingote de cobre con 1 polvo de redstone para obtener 1 Placa conductora. Usa las placas para fabricar Bobinas de cobre o como componentes eléctricos de las máquinas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:copper_coil",
+      "text": "Las Bobinas de cobre se usan en máquinas de Lux."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:photovoltaic_cell",
+      "text": "Las Células fotovoltaicas se usan para fabricar el Colector de girasol."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Prensa de manivela",
+  "icon": "solareum:hand_crank_press",
+  "category": "solareum:fabrication",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:hand_crank_press",
+      "link_recipe": true,
+      "text": "Usa un ingrediente sobre la prensa para introducir una unidad cada vez. Si la receta lleva varios ingredientes, añade la cantidad necesaria de cada uno antes de girar la manivela."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con la mano principal vacía, agáchate y usa la prensa para girar la manivela. Cuando se detenga, úsala de pie para recoger el resultado o recuperar lo que quede en la bandeja. Consulta $(l:solareum:fabrication/crafting_components)Componentes$(/l) para ver las cantidades."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:hand_crank_press"
+    }
+  ]
+}

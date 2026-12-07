@@ -1,0 +1,22 @@
+{
+  "name": "Colector de girasol",
+  "icon": "solareum:sunflower_collector",
+  "category": "solareum:energy_infrastructure",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solareum:sunflower_collector",
+      "link_recipe": true,
+      "text": "Colócalo a cielo abierto en una dimensión con luz solar y ciclo de día y noche. Genera hasta 20 Lux/t en días despejados, 10 Lux/t si le cae lluvia y 5 Lux/t durante tormentas diurnas. De noche no genera Lux."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El colector almacena 1.000 Lux y envía hasta 20 Lux/t entre todas sus salidas activas. Usa la $(l:solareum:machinery_configuration/wrench)Llave inglesa$(/l) para activar o desactivar las salidas horizontales. La pantalla muestra el acceso al cielo, el clima y la generación y salida reales."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "solareum:sunflower_collector"
+    }
+  ]
+}

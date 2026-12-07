@@ -1,0 +1,6 @@
+{
+  "name": "Energy Infrastructure",
+  "description": "Generate, store, and route Lux.",
+  "icon": "solareum:sunflower_collector",
+  "sortnum": 2
+}

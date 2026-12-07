@@ -31,6 +31,7 @@ public final class ModCreativeModeTabs {
                                 output.accept(ModItems.PHOTOVOLTAIC_CELL.get());
                                 output.accept(ModItems.COPPER_COIL.get());
                                 output.accept(ModItems.WRENCH.get());
+                                output.accept(ModItems.SOLAR_JOURNAL.get());
                                 output.accept(ModBlocks.HAND_CRANK_PRESS.get());
                                 output.accept(ModBlocks.SUNFLOWER_COLLECTOR.get());
                                 output.accept(ModBlocks.RADIANT_OVEN.get());
