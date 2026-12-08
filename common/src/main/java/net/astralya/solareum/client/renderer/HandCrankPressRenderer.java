@@ -102,50 +102,25 @@ public final class HandCrankPressRenderer
     poseStack.popPose();
 
     var tray = blockEntity.getTrayStacks();
-    if (tray.size() == 1) {
-      ItemStack trayStack = tray.getFirst();
-      renderTrayItem(
-          trayStack,
-          level,
-          poseStack,
-          bufferSource,
-          packedLight,
-          packedOverlay,
-          0.5,
-          4.25 / 16.0,
-          9.0 / 16.0,
-          0.0F,
-          TRAY_ITEM_SCALE);
-      if (trayStack.getCount() >= 2) {
+    boolean mixed = tray.size() > 1;
+    int layer = 0;
+    for (ItemStack stack : tray) {
+      // As with a single stack, show at most two copies of each ingredient.
+      int copies = Math.min(stack.getCount(), 2);
+      for (int copy = 0; copy < copies; copy++) {
+        boolean singleStackDuplicate = !mixed && copy > 0;
         renderTrayItem(
-            trayStack,
+            stack,
             level,
             poseStack,
             bufferSource,
             packedLight,
             packedOverlay,
-            0.5 + 0.6 / 16.0,
-            4.75 / 16.0,
-            8.5 / 16.0,
-            12.0F,
-            TRAY_ITEM_SCALE);
-      }
-    } else {
-      for (int i = 0; i < tray.size(); i++) {
-        double x = 0.5 + (i % 2 == 0 ? -2.0 : 2.0) / 16.0;
-        double z = (tray.size() == 2 ? 9.0 : 7.0 + 4.0 * (i / 2)) / 16.0;
-        renderTrayItem(
-            tray.get(i),
-            level,
-            poseStack,
-            bufferSource,
-            packedLight,
-            packedOverlay,
-            x,
-            4.25 / 16.0,
-            z,
-            0.0F,
-            0.25F);
+            singleStackDuplicate ? 0.5 + 0.6 / 16.0 : 0.5,
+            (4.25 + 0.5 * layer) / 16.0,
+            (singleStackDuplicate ? 8.5 : 9.0) / 16.0,
+            singleStackDuplicate ? 12.0F : 0.0F);
+        layer++;
       }
     }
     poseStack.popPose();
@@ -161,15 +136,14 @@ public final class HandCrankPressRenderer
       double x,
       double y,
       double z,
-      float rotation,
-      float scale) {
+      float rotation) {
     poseStack.pushPose();
     // The ground transform lifts the item by two pixels. Laying it flat turns that lift into a Z
     // offset.
     poseStack.translate(x, y, z);
     poseStack.mulPose(Axis.YP.rotationDegrees(rotation));
     poseStack.mulPose(Axis.XP.rotationDegrees(-90.0F));
-    poseStack.scale(scale, scale, scale);
+    poseStack.scale(TRAY_ITEM_SCALE, TRAY_ITEM_SCALE, TRAY_ITEM_SCALE);
     Minecraft.getInstance()
         .getItemRenderer()
         .renderStatic(

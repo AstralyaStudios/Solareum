@@ -1,7 +1,6 @@
 package net.astralya.solareum.client;
 
 import static net.astralya.solareum.client.screen.LuxTooltips.CONSUMPTION;
-import static net.astralya.solareum.client.screen.LuxTooltips.DESCRIPTION;
 import static net.astralya.solareum.client.screen.LuxTooltips.GENERATION;
 import static net.astralya.solareum.client.screen.LuxTooltips.HEADING;
 import static net.astralya.solareum.client.screen.LuxTooltips.INPUT;
@@ -40,8 +39,6 @@ public final class SolareumItemTooltips {
     var id = BuiltInRegistries.ITEM.getKey(stack.getItem());
     if (!Solareum.MOD_ID.equals(id.getNamespace()) || lines.isEmpty()) return;
     String item = id.getPath();
-    List<Component> details = new ArrayList<>();
-    details.add(text(KEY + item + ".description", DESCRIPTION));
     switch (item) {
       case "sunflower_collector",
           "moss_capacitor",
@@ -49,13 +46,17 @@ public final class SolareumItemTooltips {
           "vine_conduit",
           "hand_crank_press",
           "wrench" -> {
-        details.add(Component.empty());
-        if (Screen.hasShiftDown()) addDetails(item, details);
-        else details.add(text(KEY + "hold_shift", INSTRUCTION));
+        if (Screen.hasShiftDown()) {
+          List<Component> details = new ArrayList<>();
+          details.add(Component.empty());
+          addDetails(item, details);
+          lines.addAll(1, details);
+        } else {
+          lines.add(1, text(KEY + "hold_shift", INSTRUCTION));
+        }
       }
       default -> {}
     }
-    lines.addAll(1, details);
   }
 
   private static void addDetails(String item, List<Component> lines) {

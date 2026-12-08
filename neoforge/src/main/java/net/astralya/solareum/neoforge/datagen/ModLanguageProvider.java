@@ -34,37 +34,6 @@ public final class ModLanguageProvider extends LanguageProvider {
     add(ModItems.WRENCH.get(), "Wrench");
     add(ModItems.SOLAR_JOURNAL.get(), "Solar Journal");
 
-    add(
-        "tooltip.solareum.bio_fiber.description",
-        "Plant fiber pressed from leaves, vines, or bamboo.");
-    add(
-        "tooltip.solareum.bio_fiber_sheet.description",
-        "A pressed fiber sheet for crafting Lux components and machines.");
-    add(
-        "tooltip.solareum.conductive_plate.description",
-        "An electrical component manufactured from copper and redstone.");
-    add(
-        "tooltip.solareum.photovoltaic_cell.description",
-        "Converts sunlight into Lux as part of a solar collector.");
-    add(
-        "tooltip.solareum.copper_coil.description",
-        "A wound copper component for crafting Lux machines.");
-    add("tooltip.solareum.wrench.description", "Configures Lux ports and conduit connections.");
-    add(
-        "tooltip.solareum.hand_crank_press.description",
-        "Presses raw materials into crafting components by hand.");
-    add(
-        "tooltip.solareum.sunflower_collector.description",
-        "Generates Lux from daylight with access to the sky.");
-    add(
-        "tooltip.solareum.radiant_oven.description",
-        "Uses Lux to smelt items in independent lanes.");
-    add(
-        "tooltip.solareum.vine_conduit.description",
-        "Carries Lux between compatible machine ports.");
-    add(
-        "tooltip.solareum.moss_capacitor.description",
-        "Stores Lux for later delivery to machines.");
     add("tooltip.solareum.hold_shift", "Hold Shift for details");
     add("tooltip.solareum.specifications", "Specifications");
     add("tooltip.solareum.interaction", "How to Use");

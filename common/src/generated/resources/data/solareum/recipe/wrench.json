@@ -9,9 +9,9 @@
     }
   },
   "pattern": [
-    "C C",
     " C ",
-    " S "
+    " SC",
+    "C  "
   ],
   "result": {
     "count": 1,

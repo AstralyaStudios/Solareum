@@ -69,6 +69,8 @@ processResources {
 }
 
 shadowJar {
+    // Loom's data run uses the main source set directly.
+    exclude 'net/astralya/solareum/neoforge/datagen/**'
     configurations = [project.configurations.shadowBundle]
     archiveClassifier = 'dev-shadow'
 }
