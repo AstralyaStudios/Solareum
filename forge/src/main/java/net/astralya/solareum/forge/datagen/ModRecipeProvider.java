@@ -73,9 +73,9 @@ public final class ModRecipeProvider extends RecipeProvider {
         .unlockedBy("has_copper_coil", has(ModItems.COPPER_COIL.get()))
         .save(recipeOutput, new ResourceLocation(Solareum.MOD_ID, "moss_capacitor"));
     ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.WRENCH.get())
-        .pattern("C C")
         .pattern(" C ")
-        .pattern(" S ")
+        .pattern(" SC")
+        .pattern("C  ")
         .define('C', Items.COPPER_INGOT)
         .define('S', Items.STICK)
         .unlockedBy("has_copper_ingot", has(Items.COPPER_INGOT))

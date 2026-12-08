@@ -1,37 +1,59 @@
-# Solareum 1.20.1
+![Solareum](https://cdn.modrinth.com/data/cached_images/c5007d6a30802197d4055cd8bfb5bcb3a89b6095.png)
 
-Solareum 0.0.1-beta targets Minecraft 1.20.1 on Fabric and Forge with Java 17.
+[![Join Discord](https://img.shields.io/discord/1064760109760253952?color=brightgreen&label=Discord)](https://discord.gg/fcbH6BqW3X)
 
-The development client starts with no recipe viewer by default. Select one with
-`-Precipe_viewer=jei`, `-Precipe_viewer=rei`, or `-Precipe_viewer=emi`.
-Both mod JARs contain the Solareum integrations. Players can install any supported
-viewer separately.
+![Separator](https://cdn.modrinth.com/data/cached_images/86377af53f305565be32c7d85442a57b1686d937.png)
 
-## Data generation
+### **About**
 
-The Forge data run is the generator for both loaders. It writes to
-`common/src/generated/resources`, which ships in both JARs. The providers cover
-the Press blockstate, generated item models, crafting and Press recipes with
-their unlock advancements, block drops, the item tag, and English localization.
-Multipart states, detailed block models, textures, sounds, and Spanish
-translations are maintained in `common/src/main/resources`. Fabric consumes the
-same generated resources.
+Solareum is a solarpunk technology mod centered on renewable energy, sustainable machinery, and the integration of nature and technology.
 
-## Verification
+Gather natural materials, process plant fibers and fabricate technological components with the Hand-Crank Press. Harness sunlight through Sunflower Collectors, generate a renewable form of energy known as Lux, and power machinery such as the Radiant Oven.
 
-Run with Java 17.
+Connect your machines through living Vine Conduits, preserve surplus energy in Moss Capacitors, and configure your infrastructure using the Wrench.
 
-```sh
-./gradlew :common:spotlessApply :fabric:spotlessApply :forge:spotlessApply
-./gradlew :common:spotlessCheck :fabric:spotlessCheck :forge:spotlessCheck
-./gradlew :common:compileJava :fabric:compileJava :forge:compileJava
-./gradlew :fabric:build :forge:build
-./gradlew :common:stabilizationCheck
-```
+Rather than replacing nature with technology, Solareum encourages you to build around it, gradually transforming your home, workshop, and settlement into an interconnected, self-sustaining ecosystem.
 
-The Moss Capacitor uses the vanilla lever click at the original volume and pitch
-because Minecraft 1.20.1 lacks the copper bulb sound event.
+![Separator](https://cdn.modrinth.com/data/cached_images/86377af53f305565be32c7d85442a57b1686d937.png)
 
+### **Suggested Mods**
+
+**🔎 Recipe Viewers**
+
+Solareum supports EMI, JEI, and REI, including dedicated recipe displays for the Hand-Crank Press.
+
+For the best experience, EMI is especially recommended, providing a convenient way to explore Solareum's fabrication processes and crafting recipes.
+
+![Separator](https://cdn.modrinth.com/data/cached_images/86377af53f305565be32c7d85442a57b1686d937.png)
+
+### **For Developers**
+
+Solareum is designed with expandability and compatibility in mind, providing a foundation for addons, datapacks, and modpack-specific content.
+
+It makes use of:
+
+*   Tags for expandable material behavior.
+*   Data-driven fabrication and crafting recipes.
+*   Custom recipe types supporting multiple ingredients.
+*   A shared internal energy system built around Lux.
+
+You are welcome to develop addons and integrations that build upon Solareum's technological systems and ecological themes.
+
+![Separator](https://cdn.modrinth.com/data/cached_images/86377af53f305565be32c7d85442a57b1686d937.png)
+
+### **Additional Information**
+
+**🛠️ Development**
+
+Solareum is currently in beta. This first release establishes the foundations of its renewable technology system, with future development aiming to explore additional energy sources, water infrastructure, living transportation networks, ecological automation, and architectural technology.
+
+**📦 Modpack / Addon Usage**
+
+You are welcome to include Solareum in your modpacks or create addons for it.
+
+**💬 Feedback & Community**
+
+Suggestions, bug reports, and feedback are always welcome. Help us shape the future of Solareum as its ecosystem continues to grow.
 ## Solar Journal
 
 Craft the Solar Journal from a vanilla Book and one Bio-Fiber, or find it in the
